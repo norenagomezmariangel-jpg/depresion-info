@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cuando todo pesa: la depresión explicada desde quien la siente</title>
+    <style>
+        /* CONFIGURACIÓN GLOBAL - MODELO DE CAJA */
+        * {
+            box-sizing: border-box; 
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #6c7ae0;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* 1. MENÚ DE NAVEGACIÓN CON POSICIONAMIENTO STICKY */
+        nav {
+            background-color: #4f5bd5; 
+            width: 100%;                
+            padding: 10px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        /* --- IMPLEMENTACIÓN MODELO DE CAJA Y POSICIÓN --- */
+        .contenedor-maqueta {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 30px;
+            background-color: #eef0ff;
+            margin: 20px;
+            border-radius: 15px;
+            border: 2px dashed #6c7ae0;
+        }
+
+        .caja-info {
+            /* Modelo de Caja */
+            width: 300px;
+            padding: 25px;            /* Espacio interno */
+            border: 2px solid #6c7ae0; /* Borde */
+            margin: 15px;             /* Espacio externo */
+            background-color: white;
+            border-radius: 8px;
+            
+            /* Posicionamiento */
+            position: relative; 
+            box-shadow: 4px 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .etiqueta-posicionada {
+            /* Posicionamiento Absoluto respecto a la caja */
+            position: absolute;
+            top: -15px;
+            left: 15px;
+            padding: 5px 15px;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .bg-mito { background-color: #e74c3c; }    /* Rojo */
+        .bg-realidad { background-color: #27ae60; } /* Verde */
+
+        /* ESTILOS ORIGINALES */
+        #quees, #ayuda, .frase { line-height: 1.6; }
+        section ul li { list-style-type: circle; color: #444; }
+
+        section {
+            padding: 25px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2, h3 { color: #4f5bd5; }
+
+        footer {
+            background-color: #6c7ae0;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .frase {
+            font-style: italic;
+            background-color: #eef0ff;
+            padding: 15px;
+            border-left: 5px solid #6c7ae0;
+            margin-top: 10px;
+        }
+
+        .autor-info p { font-size: 16px; margin: 8px 0; }
+        .autor-info strong { color: #4f5bd5; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        table, th, td { border: 1px solid #ccc; }
+        th { background-color: #6c7ae0; color: white; padding: 10px; }
+        td { padding: 10px; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cuando todo pesa: la depresión explicada desde quien la siente </h1>
+    <p>Hablar cuando el silencio duele</p>
+</header>
+
+<nav>
+    <a href="#quees">¿Qué es?</a>
+    <a href="#mitos">Mitos vs Realidad</a>
+    <a href="#sentimientos">¿Cómo se siente?</a>
+    <a href="#comparacion">Tristeza vs Depresión</a>
+    <a href="#senales">Señales</a>
+    <a href="#ayuda">Buscar ayuda</a>
+    <a href="#autor">Autor</a>
+</nav>
+
+<section id="quees">
+   <h2>¿Qué es la depresión?</h2>
+        <p>
+            La depresión no es simplemente estar triste. La tristeza es una emoción normal y transitoria.
+            La depresión, en cambio, es un estado emocional persistente que afecta la forma de sentir,
+            pensar, percibirse, socializar y relacionarse con la vida.
+        </p>
+        <p>
+            La depresión puede afectar a personas de cualquier edad, pero puede confundir porque a menudo
+            se manifiesta de forma diferente en niños, adolescentes y personas adultas, y muchas veces no
+            se nota a simple vista.
+        </p>
+</section>
+
+
+<section id="mitos">
+    <h2>Mito / Realidad</h2>
+    
+    <div class="contenedor-maqueta row g-4 justify-content-center">
+        
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+            <div class="caja-info">
+                <span class="etiqueta-posicionada bg-mito">MITO</span>
+                <h3>"Es solo falta de voluntad"</h3>
+                <p>Muchas personas creen que basta con "echarle ganas" o "ser positivo" para salir de la depresión.</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+            <div class="caja-info">
+                <span class="etiqueta-posicionada bg-realidad">REALIDAD</span>
+                <h3>Es una condición médica</h3>
+                <p>La depresión involucra cambios biológicos en el cerebro. No se elige tenerla, igual que no se elige tener gripe.</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+            <div class="caja-info">
+                <span class="etiqueta-posicionada bg-mito">MITO</span>
+                <h3>"Solo afecta a gente débil"</h3>
+                <p>Existe el estigma de que la salud mental está ligada a la fortaleza del carácter.</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+            <div class="caja-info">
+                <span class="etiqueta-posicionada bg-realidad">REALIDAD</span>
+                <h3>Afecta a cualquier persona</h3>
+                <p>No discrimina por éxito, dinero o personalidad. Personas muy fuertes atraviesan procesos depresivos profundos.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="sentimientos">
+    <h2>¿Cómo se siente una persona con depresión?</h2>
+        <ul>
+           <li>Cansancio constante</li>
+            <li>Falta de motivación</li>
+            <li>Tristeza profunda o vacío</li>
+            <li>Baja autoestima</li>
+            <li>Sentirse solo/a incluso con gente alrededor</li>
+        </ul>
+
+    <h2>Cosas que puede experimentar una persona con depresión</h2>
+
+    <details><summary>1. El impacto en la percepción y las emociones</summary><p>La visión del mundo cambia drásticamente. Los colores parecen menos vibrantes y las emociones positivas resultan inalcanzables. La culpa y la autocrítica se intensifican.</p></details>
+    <details><summary>2. El agotamiento físico y mental</summary><p>El cuerpo se siente pesado y las actividades diarias requieren un esfuerzo enorme. La mente se llena de pensamientos repetitivos que agotan la concentración.</p></details>
+    <details><summary>3. La desconexión con el entorno</summary><p>Las relaciones personales se ven afectadas. Aunque haya personas alrededor, la sensación de aislamiento emocional se vuelve abrumadora.</p></details>
+    <details><summary>4. El insomnio y los cambios en el sueño</summary><p>Dormir deja de ser reparador. La mente permanece activa durante la noche y el cansancio se acumula.</p></details>
+    <details><summary>5. El impacto en la alimentación</summary><p>El apetito puede disminuir o aumentar de forma descontrolada, afectando la relación con la comida.</p></details>
+    <details><summary>6. Los pensamientos recurrentes y la desesperanza</summary><p>Las ideas negativas se repiten constantemente y la esperanza en el futuro se debilita.</p></details>
+    <details><summary>7. La dificultad para expresar lo que ocurre</summary><p>Las palabras no siempre alcanzan para describir lo que se siente, por lo que muchas veces se opta por el silencio.</p></details>
+    <details><summary>8. La resistencia al cambio y la ayuda</summary><p>Pedir ayuda puede generar miedo y hacer que la persona enfrente el problema en soledad.</p></details>
+    <details><summary>9. Un desafío invisible para quienes lo rodean</summary><p>Desde fuera, la depresión no siempre es evidente. Detrás de una sonrisa puede existir una lucha interna constante.</p></details>
+
+    <div class="frase">"A veces las personas sonríen, pero por dentro están luchando."</div>
+</section>
+
+<section id="comparacion">
+     <h2>Tabla Comparativa: Tristeza vs. Depresión</h2>
+   <p>
+        La tristeza es una emoción natural y temporal, mientras que la depresión es un trastorno mental clínico,
+        persistente e incapacitante que requiere tratamiento profesional.
+    </p>
+    <table>
+        <tr><th>Característica</th><th>Tristeza</th><th>Depresión</th></tr>
+        <tr><td>Naturaleza</td><td>Emoción humana sana y pasajera.</td><td>Trastorno mental clínico.</td></tr>
+        <tr><td>Duración</td><td>Horas o días.</td><td>Mínimo 2 semanas o más.</td></tr>
+        <tr><td>Causa</td><td>Generalmente identificable.</td><td>Puede no tener causa clara.</td></tr>
+        <tr><td>Funcionalidad</td><td>Se mantiene la rutina.</td><td>Interfiere en la vida diaria.</td></tr>
+        <tr><td>Anhedonia</td><td>Rara.</td><td>Común; incapacidad de disfrutar actividades.</td></tr>
+        <tr><td>Tratamiento</td><td>Apoyo emocional y tiempo.</td><td>Requiere intervención profesional (terapia/fármacos).</td></tr>
+    </table>
+   <h3>Diferencias Clave</h3>
+    <ul>
+        <li><strong>Anhedonia:</strong> La depresión incluye la incapacidad de sentir placer (anhedonia), algo que no sucede en la tristeza normal.
+</li>
+        <li><strong>Autocuidado:</strong> Una persona triste mantiene su higiene y rutina, mientras que en la depresión, la abulia lleva a abandonar las actividades diarias.</li>
+        <li><strong>Pensamiento:</strong> En la depresión predomina la desesperanza y la visión negativa del futuro.
+</li>
+    </ul>
+
+    <p>
+        Más información sobre las diferencias entre tristeza y depresión: 
+        <a href="https://www.medicalnewstoday.com/articles/es/depresion-versus-tristeza" target="_blank" style="color: #4f5bd5; font-weight: bold; text-decoration: underline;">
+            medicalnewstoday.com/articles/es/depresion-versus-tristeza
+        </a>
+    </p>
+</section>
+
+<section id="senales">
+    <h2>Señales de alerta</h2>
+    <p>Estas señales no sirven para diagnosticar, pero ayudan a estar atentos:</p>
+    <ul>
+        <li>Aislamiento de amigos o familia</li>
+            <li>Irritabilidad Aumentada y Reacciones Desproporcionadas</li>
+            <li>Pérdida de interés en actividades que antes gustaban</li>
+           <li>Alteraciones del sueño</li>
+          <li>Pensamientos frecuentes sobre la muerte o el suicidio</li>
+          <li>Fatiga Persistente y Falta de Energía Inexplicable</li>
+          <li>Dificultad para Concentrarse y Tomar Decisiones</li>
+          <li>Cambios en el Apetito o el Peso Sin Razón Aparente</li>
+          <li>Sentimientos de Culpa o Inutilidad Excesivoso</li>
+          <li> sensación de inquietud interna, nerviosismo o agitación. No se puede estar quieto, se sienten ganas de moverse, pero al mismo tiempo no hay energía para hacerlo.</li>
+        </ul>
+</section>
+
+<section id="ayuda">
+    <h2>¿Cómo buscar ayuda?</h2>
+    <p>Pedir ayuda no es una debilidad. Es un acto de valentía.</p>
+    <p>Si estás pasando por depresión, puede que pedir ayuda se siente imposible. Tal vez pienses que nadie te va a entender, que exageras o que deberías poder con todo por tu cuenta. Pero no es así.</p>
+    <p>No tienes que tocar fondo para merecer apoyo. Sentirte cansado/a, vacío/a o sin ganas ya es una razón válida para hablar.</p>
+    <ul>
+        <li>Intenta hablar con alguien de confianza.</li>
+        <li>No necesitas explicar todo perfectamente. Decir “no me siento bien” es suficiente.</li>
+        <li>Buscar apoyo profesional es cuidarte.</li>
+        <li>Si hoy no tienes fuerzas para hablar, mostrar esta página puede ser una forma de pedir ayuda.</li>
+    </ul>
+    <div class="frase">
+        "Pedir ayuda no hace que el dolor desaparezca de inmediato, pero evita que tengas que cargarlo solo/a."
+    </div>
+</section>
+
+<section id="autor">
+    <h2>Información del autor</h2>
+    <div class="autor-info">
+        <p><strong>Nombre:</strong> Mariangel Noreña Gomez</p>
+        <p><strong>Correo electrónico:</strong> norenagomezmariangel@gmail.com</p>
+        <p><strong>Institución educativa:</strong> Skolmi</p>
+    </div>
+</section>
+
+<section id="conclusion">
+    <h2>Conclusión</h2>
+    <p>Elegí este tema porque soy una persona que padece depresión y creé esta página web con cosas que me parecen muy importantes sobre la depresión para poder comprenderla un poco desde adentro y desde afuera para tener más conciencia sobre la depresión es importante hablar de la salud mental.
+            Informarnos nos ayuda a entender mejor a los demás y a nosotros mismos.</p>
+</section>
+
+<footer>
+    <p>Sitio web sobre la depresión contiene algunas preguntas como ¿Qué es la depresión? ¿Cómo se siente una persona con depresión? Señales de alerta y ¿Cómo buscar ayuda?</p>
+</footer>
+
+</body>
+</html>
